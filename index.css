@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+    margin: 0;
+    /* font-family: serif; */
+    /* font-weight: bold; */
+    background-color: #f9c6cf;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.question {
+   font-family: "Sacramento", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 52px;
+  
+}
+
+.options {
+    margin-top: 20px;
+}
+
+.button{
+    background-color: transparent;
+    border-radius: 10%;
+    padding: 10px 20px;
+    margin: 0 10px;
+cursor: pointer;
+
+}
+
+
+
